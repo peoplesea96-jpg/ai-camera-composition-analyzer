@@ -1,0 +1,5 @@
+{
+  "name": "AI Camera Composition Analyzer",
+  "description": "Analyze camera angles, shot types, and framing from images to generate optimized AI image prompts.",
+  "requestFramePermissions": []
+}
